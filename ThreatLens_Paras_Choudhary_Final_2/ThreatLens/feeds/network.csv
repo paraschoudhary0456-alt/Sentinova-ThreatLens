@@ -1,0 +1,5 @@
+value,confidence,reputation,origin,category
+192.0.2.42,99,98,New York,Botnet
+203.0.113.44,74,78,Sydney,Scanning
+198.51.100.6,56,62,Frankfurt,Scanning
+2001:db8::10,98,92,Tokyo,Botnet

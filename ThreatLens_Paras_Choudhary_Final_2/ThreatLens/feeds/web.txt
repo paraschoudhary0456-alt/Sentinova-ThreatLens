@@ -1,0 +1,2 @@
+https://login.example/account
+https://update.example/path

@@ -1,0 +1,10 @@
+Sentinova ThreatLens | Local verification
+Python 3.13.7
+Six training exercises run on an extracted project copy with temporary data.
+
+python learn.py 1   PASS
+python learn.py 2   PASS
+python learn.py 3   PASS
+python learn.py 4   PASS
+python learn.py 5   PASS
+python learn.py 6   PASS
